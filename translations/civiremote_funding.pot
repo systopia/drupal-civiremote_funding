@@ -510,7 +510,7 @@ msgid "»"
 msgstr ""
 
 #: config/optional/views.view.civiremote_funding_amount_approved_change_request_list.yml:0 config/optional/views.view.civiremote_funding_application_list.yml:0 config/optional/views.view.civiremote_funding_combined_application_process_list.yml:0 config/optional/views.view.civiremote_funding_combined_case_list.yml:0 config/optional/views.view.civiremote_funding_drawdown_list.yml:0 config/optional/views.view.civiremote_funding_task_list.yml:0 config/optional/views.view.civiremote_funding_transfer_contract.yml:0 config/optional/views.view.civiremote_funding_transfer_contract_list.yml:0
-msgid "Apply"
+msgid "Apply filter"
 msgstr ""
 
 #: config/optional/views.view.civiremote_funding_amount_approved_change_request_list.yml:0 config/optional/views.view.civiremote_funding_application_list.yml:0 config/optional/views.view.civiremote_funding_combined_application_process_list.yml:0 config/optional/views.view.civiremote_funding_combined_case_list.yml:0 config/optional/views.view.civiremote_funding_drawdown_list.yml:0 config/optional/views.view.civiremote_funding_task_list.yml:0 config/optional/views.view.civiremote_funding_transfer_contract.yml:0 config/optional/views.view.civiremote_funding_transfer_contract_list.yml:0

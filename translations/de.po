@@ -558,8 +558,8 @@ msgstr ""
 #: config/optional/views.view.civiremote_funding_task_list.yml:0
 #: config/optional/views.view.civiremote_funding_transfer_contract.yml:0
 #: config/optional/views.view.civiremote_funding_transfer_contract_list.yml:0
-msgid "Apply"
-msgstr "Anwenden"
+msgid "Apply filter"
+msgstr "Filter anwenden"
 
 #: config/optional/views.view.civiremote_funding_amount_approved_change_request_list.yml:0
 #: config/optional/views.view.civiremote_funding_application_list.yml:0
